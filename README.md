@@ -35,6 +35,7 @@ All hostnames, internal IPs, account names, and sensitive identifiers are redact
 | 03 | [Process Creation Visibility (4688)](reports/03-process-creation-4688.md) | Command-line logging across Windows, ossec.conf & Wazuh | Verified end-to-end (~3.6 s ingestion latency) |
 | 04 | [Connectify Alert Triage](reports/04-connectify-false-positive.md) | High-frequency system-process-name alert analysis | Confirmed False Positive (FP) — tuning plan defined |
 | 05 | [Vulnerability Detection Triage](reports/05-vulnerability-triage.md) | Prioritizing 77 Critical findings (2,457 total) | Action plan separating Fixed in vs no fixed version yet |
+- [Report 06: Network Reconnaissance Against Wazuh Manager (Ports 1514/1515)](reports/Report_06_Nmap_Recon_Wazuh_Manager.md) — T1046 | True Positive (Simulated Purple Team Exercise)
 
 > Additional Baseline Note: A recurring Defender\Policy Manager alert observed earlier in the lab was scoped to the initial agent enrollment window (~5 days).
 
